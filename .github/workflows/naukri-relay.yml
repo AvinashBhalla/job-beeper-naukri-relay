@@ -33,7 +33,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: AvinashBhalla/job-beeper
-          ref: v2-live-radar
+          ref: main
           path: private-app
           token: ${{ secrets.PRIVATE_APP_READ_TOKEN }}
           sparse-checkout: |
